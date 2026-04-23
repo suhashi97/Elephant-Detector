@@ -1,0 +1,12 @@
+names:
+- elephant
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: elephant-detection-7fnow
+  url: https://universe.roboflow.com/gp9-cao/elephant-detection-7fnow/dataset/2
+  version: 2
+  workspace: gp9-cao
+test: ../test/images
+train: ../train/images
+val: ../valid/images

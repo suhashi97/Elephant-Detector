@@ -1,0 +1,12 @@
+names:
+- Elephant
+nc: 1
+roboflow:
+  license: CC BY 4.0
+  project: elephant-detection-cxnt1
+  url: https://universe.roboflow.com/roboflow-universe-projects/elephant-detection-cxnt1/dataset/4
+  version: 4
+  workspace: roboflow-universe-projects
+test: ../test/images
+train: ../train/images
+val: ../valid/images

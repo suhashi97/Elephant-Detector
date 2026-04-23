@@ -1,0 +1,12 @@
+names:
+- Elephant
+nc: 1
+roboflow:
+  license: Public Domain
+  project: elephant-detection-47ezw
+  url: https://universe.roboflow.com/smartfence/elephant-detection-47ezw/dataset/1
+  version: 1
+  workspace: smartfence
+test: ../test/images
+train: ../train/images
+val: ../valid/images

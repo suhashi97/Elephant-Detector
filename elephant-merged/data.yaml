@@ -1,0 +1,7 @@
+path: C:\Users\patel\OneDrive\Desktop\Elephant Detector\elephant-merged
+train: train/images
+val: valid/images
+test: test/images
+
+nc: 1
+names: ['Elephant']

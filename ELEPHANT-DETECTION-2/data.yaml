@@ -1,0 +1,13 @@
+names:
+- '0'
+- Elephant
+nc: 2
+roboflow:
+  license: CC BY 4.0
+  project: elephant-detection-h9pf7
+  url: https://universe.roboflow.com/ilakiyaa/elephant-detection-h9pf7/dataset/2
+  version: 2
+  workspace: ilakiyaa
+test: ../test/images
+train: ../train/images
+val: ../valid/images
